@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Trang phụ - Tài nguyên mở rộng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="brand">
+      <img src="school-logo.png" alt="Logo trường" class="school-logo">
+      <h3>Trường THPT ABC</h3>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Trang chủ</a>
+      <a href="#resources" class="nav-link">Tài nguyên</a>
+      <a href="#guides" class="nav-link">Hướng dẫn GV</a>
+      <a href="#slides" class="nav-link">Mẫu slide & Docs</a>
+    </nav>
+    <div class="sidebar-footer">
+      <button id="themeToggle" class="btn small">Chế độ tối / sáng</button>
+      <button id="logoutBtn" class="btn small">Đăng xuất</button>
+    </div>
+  </aside>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <button id="openSidebar" class="icon-btn" aria-label="Mở menu">☰</button>
+    <div class="topbar-title">
+      <h1>Trang phụ & Tài nguyên mở rộng</h1>
+      <p class="muted">Bổ sung tài liệu, video, mẫu bài giảng, hỗ trợ giáo viên</p>
+    </div>
+  </header>
+
+  <main class="main" id="main">
+
+    <!-- Resources -->
+    <section id="resources" class="panel reveal">
+      <h2>1. Tài nguyên bổ sung</h2>
+      <div class="grid-3" id="extraResources">
+        <!-- Nội dung load từ JSON -->
+      </div>
+    </section>
+
+    <!-- Guides -->
+    <section id="guides" class="panel reveal">
+      <h2>2. Hướng dẫn giáo viên</h2>
+      <ul id="guidesList" class="muted">
+        <li>Tạo lớp & giao bài tập</li>
+        <li>Chấm bài & phản hồi trực tuyến</li>
+        <li>Thao tác trên điện thoại cho học sinh</li>
+        <li>Quản lý tiến độ lớp & báo cáo</li>
+      </ul>
+    </section>
+
+    <!-- Slides / Docs -->
+    <section id="slides" class="panel reveal">
+      <h2>3. Mẫu slide & Docs</h2>
+      <div class="grid-3">
+        <div class="card reveal">
+          <h4>Mẫu bài giảng Flipped Classroom</h4>
+          <p class="muted">Template Google Slides & Docs</p>
+          <a href="#" target="_blank" class="btn ghost">Tải xuống</a>
+        </div>
+        <div class="card reveal">
+          <h4>Checklist triển khai lớp học</h4>
+          <p class="muted">Danh sách công việc triển khai tuần 1-8</p>
+          <a href="#" target="_blank" class="btn ghost">Tải xuống</a>
+        </div>
+        <div class="card reveal">
+          <h4>Video hướng dẫn giáo viên</h4>
+          <p class="muted">5 phút hướng dẫn thao tác cơ bản</p>
+          <a href="#" target="_blank" class="btn ghost">Xem video</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+
+  <script>
+    // Load extraResources từ data.json
+    async function loadExtraResources() {
+      try {
+        const res = await fetch("data.json");
+        const data = await res.json();
+        const container = document.getElementById("extraResources");
+        container.innerHTML = data.resources.map(r => `
+          <div class="card reveal">
+            <h4>${r.title}</h4>
+            <p class="muted">${r.desc}</p>
+            ${r.link ? `<p><a href="${r.link}" target="_blank" class="btn ghost">Xem tài liệu</a></p>` : ""}
+          </div>
+        `).join("");
+      } catch (err) {
+        console.error(err);
+      }
+    }
+    loadExtraResources();
+  </script>
+
+</body>
+</html>

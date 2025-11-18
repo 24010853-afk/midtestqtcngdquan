@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nền tảng học trực tuyến – Trường THPT (2.500 HS)</title>
+  <meta name="description" content="So sánh Google Classroom & Microsoft Teams; phân tích theo TAM, TPACK, SAMR; lộ trình triển khai, đề xuất." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="brand">
+      <img src="<!-- Thêm trong <body>, thường đặt đầu trang -->
+<img src="https://drive.google.com/uc?export=view&id=1qCKMNAFgcHRz35B4axeIi-8VQzKYeEkr" 
+     alt="Logo Google Classroom" 
+     class="logo-top">
+" alt="Logo trường" class="school-logo">
+      <h3>Trường THPT</h3>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Trang chủ</a>
+      <a href="#summary" class="nav-link">Tóm tắt</a>
+      <a href="#concepts" class="nav-link">Khái niệm</a>
+      <a href="#models" class="nav-link">TAM / TPACK</a>
+      <a href="#compare" class="nav-link">So sánh</a>
+      <a href="#reasons" class="nav-link">Tại sao chọn Classroom</a>
+      <a href="#extras" class="nav-link">Tài nguyên</a>
+      <a href="about.html" class="nav-link">Trang phụ</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button id="themeToggle" class="btn small">Chế độ tối / sáng</button>
+      <button id="logoutBtn" class="btn small">Đăng xuất</button>
+    </div>
+  </aside>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <button id="openSidebar" class="icon-btn" aria-label="Mở menu">☰</button>
+    <div class="topbar-title">
+      <h1>Nền tảng học trực tuyến • Trường THPT</h1>
+      <p class="muted">Quy mô 2.500 học sinh — đề xuất & lộ trình triển khai</p>
+    </div>
+    <div class="top-actions">
+      <button id="loginBtn" class="btn">Đăng nhập</button>
+      <button id="registerBtn" class="btn ghost">Đăng ký</button>
+    </div>
+  </header>
+
+  <!-- HERO with parallax layers -->
+  <section class="hero" id="hero" aria-label="Giới thiệu">
+    <div class="parallax layer back" data-speed="0.2" style="background-image:url('bg-back.jpg')"></div>
+    <div class="parallax layer mid" data-speed="0.45" style="background-image:url('bg-mid.png')"></div>
+    <div class="parallax layer front" data-speed="0.8" style="background-image:url('bg-front.png')"></div>
+
+    <div class="hero-content">
+      <h2 class="title">Chọn nền tảng học trực tuyến tối ưu cho trường THPT 2.500 học sinh</h2>
+      <p class="subtitle">Ưu tiên: dễ dùng — chi phí thấp — hỗ trợ học ngoài giờ — phù hợp với giáo viên ít trải nghiệm CNTT</p>
+      <div class="hero-ctas">
+        <a href="#compare" class="btn primary">Xem so sánh</a>
+        <a href="#reasons" class="btn ghost">Tại sao Classroom?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main" id="main" tabindex="-1">
+
+    <!-- SUMMARY -->
+    <section id="summary" class="panel reveal">
+      <h2>1. Tóm tắt vấn đề</h2>
+      <div id="summaryText" class="content muted">Đang tải...</div>
+      <div class="meta-grid">
+        <div class="meta-item"><strong>Quy mô</strong><span>2.500 học sinh</span></div>
+        <div class="meta-item"><strong>Ngân sách</strong><span>Hạn chế</span></div>
+        <div class="meta-item"><strong>GV CNTT</strong><span>Ít kinh nghiệm</span></div>
+        <div class="meta-item"><strong>Mục tiêu</strong><span>Dễ dùng, miễn phí, triển khai nhanh</span></div>
+      </div>
+    </section>
+
+    <!-- CONCEPTS -->
+    <section id="concepts" class="panel reveal">
+      <h2>2. Khái niệm & Mô hình học</h2>
+
+      <article class="card">
+        <h3>Nền tảng học trực tuyến (LMS / MOOCs)</h3>
+        <p class="muted" id="platformDefinition">Đang tải...</p>
+      </article>
+
+      <article class="card">
+        <h3>Học tập ngoài giờ</h3>
+        <ul id="extracurricularList" class="muted">
+          <!-- populated from JSON -->
+        </ul>
+      </article>
+    </section>
+
+    <!-- MODELS: TAM TPACK SAMR -->
+    <section id="models" class="panel reveal">
+      <h2>3. Mô hình phân tích (TAM, TPACK, SAMR)</h2>
+
+      <div class="grid-3">
+        <div class="model card">
+          <h4>TAM</h4>
+          <p id="tamText" class="muted">Đang tải...</p>
+        </div>
+
+        <div class="model card">
+          <h4>TPACK</h4>
+          <p id="tpackText" class="muted">Đang tải...</p>
+        </div>
+
+        <div class="model card">
+          <h4>SAMR</h4>
+          <p id="samrText" class="muted">Đang tải...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARE -->
+    <section id="compare" class="panel reveal">
+      <h2>4. So sánh: Google Classroom vs Microsoft Teams</h2>
+      <div id="platformGrid" class="grid-2">
+        <!-- populated by JSON - each card includes logo, features, pros/cons -->
+      </div>
+
+      <div class="compare-table-wrap">
+        <table class="compare-table" aria-label="Bảng so sánh nhanh">
+          <thead>
+            <tr><th>Tiêu chí</th><th>Google Classroom</th><th>Microsoft Teams</th></tr>
+          </thead>
+          <tbody id="compareRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- REASONS -->
+    <section id="reasons" class="panel reveal">
+      <h2>5. Vì sao nên chọn Google Classroom?</h2>
+      <ul id="reasonsList" class="muted">
+        <!-- populated -->
+      </ul>
+
+      <div class="cta-row">
+        <button id="startPilot" class="btn primary">Bắt đầu pilot 5 lớp</button>
+        <button id="downloadPlan" class="btn ghost">Tải lộ trình triển khai</button>
+      </div>
+    </section>
+
+    <!-- EXTRAS -->
+    <section id="extras" class="panel reveal">
+      <h2>6. Tài nguyên & Hỗ trợ</h2>
+      <div id="resources" class="grid-3 muted">
+        <!-- links, video, guides from JSON -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LOGIN / REGISTER MODAL -->
+  <div id="authModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeAuth">✕</button>
+      <h3 id="authTitle">Đăng nhập</h3>
+
+      <form id="authForm" class="auth-form">
+        <label>Email
+          <input type="email" id="authEmail" required />
+        </label>
+
+        <label>Mật khẩu
+          <input type="password" id="authPassword" required minlength="6" />
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary" id="authSubmit">Đăng nhập</button>
+          <button type="button" id="switchToRegister" class="btn ghost">Chuyển sang đăng ký</button>
+        </div>
+
+        <div id="authMessage" class="muted small"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- OPTIONAL: toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  
+  <section id="video" class="panel reveal">
+  <h2>Video hướng dẫn Google Classroom</h2>
+  <div class="video-container">
+    <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/HwTK4OJAy48?si=mDeujBycw5vw4OT2" 
+            title="YouTube video" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+  
+  
+    </section>
+
+    <footer>
+        <p>Thiết kế bởi Bùi Anh Quân – 2025</p>
+    </footer>
+	
+	
+
+
+  <script src="script.js" defer></script>
+</body>
+</html>

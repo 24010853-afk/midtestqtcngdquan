@@ -1,0 +1,61 @@
+{
+  "summary": "<p>Trường Trung học Phổ thông có quy mô <strong>2.500 học sinh</strong>. Mục tiêu là triển khai nền tảng học trực tuyến hỗ trợ học ngoài giờ, tối ưu chi phí và phù hợp với đội ngũ giáo viên chưa thành thạo công nghệ. Trường cần một giải pháp cho phép: quản lý lớp học, giao & chấm bài, theo dõi tiến độ học sinh, hỗ trợ học tự học (self-paced), và có lộ trình tập huấn cho giáo viên.</p><p>Yêu cầu kỹ thuật: chạy tốt trên máy cấu hình yếu, truy cập được bằng điện thoại; chi phí phải thấp hoặc miễn phí; có tài liệu hướng dẫn và cộng đồng hỗ trợ.</p>",
+  "platformDefinition": "LMS (Learning Management System) là hệ thống quản lý học tập trực tuyến. Nó cho phép quản trị viên, giáo viên và học sinh tương tác trên môi trường số: tạo khóa học, phân phối nội dung, giao bài, kiểm tra, và theo dõi tiến độ. MOOCs là các khóa mở quy mô lớn. Blended Learning và Flipped Classroom là mô hình tích hợp trực tuyến và trực tiếp.",
+  "extracurricular": [
+    "Học qua dự án (Project-based learning): tích hợp nhiệm vụ thực tế - tăng kỹ năng vận dụng",
+    "Câu lạc bộ học thuật/ nghề nghiệp (Learning clubs)",
+    "Khóa học theo tiến độ cá nhân (Self-paced online learning)",
+    "Mentorship / Peer learning: hỗ trợ bởi sinh viên cao hơn hoặc giáo viên cố vấn",
+    "Workshop – hoạt động trải nghiệm và thực hành"
+  ],
+  "models": {
+    "TAM": "TAM (Technology Acceptance Model) đánh giá mức độ chấp nhận công nghệ dựa trên: Perceived Usefulness (PU) và Perceived Ease of Use (PEOU). Với đội ngũ giáo viên ít kinh nghiệm CNTT, PEOU là yếu tố then chốt. Google Classroom có PEOU cao do giao diện đơn giản và tích hợp sẵn các công cụ Google.",
+    "TPACK": "TPACK (Technological Pedagogical Content Knowledge) nhấn mạnh sự giao thoa giữa kiến thức nội dung (CK), phương pháp sư phạm (PK) và công nghệ (TK). Một nền tảng tối ưu cần hỗ trợ giáo viên kết hợp các kiến thức này để thiết kế bài dạy hiệu quả.",
+    "SAMR": "SAMR (Substitution, Augmentation, Modification, Redefinition) dùng để đánh giá mức độ tích hợp công nghệ. Google Classroom thường hỗ trợ S/A tốt (thay thế và nâng cao), còn Teams có nhiều khả năng tiến tới M/R nhờ tính năng cộng tác thời gian thực."
+  },
+  "platforms": [
+    {
+      "name": "Google Classroom",
+      "logo": "google-classroom-logo.png",
+      "description": "Nền tảng nhẹ, dễ sử dụng, tích hợp sâu với Google Drive/Docs/Meet.",
+      "features": ["Tạo lớp & bài tập", "Chấm điểm & phản hồi nhanh", "Tích hợp Google Drive", "Truy cập trên điện thoại"],
+      "pros": ["Miễn phí", "Dễ dùng cho giáo viên", "Tài liệu & cộng đồng lớn"],
+      "cons": ["Ít tính năng họp lớp nâng cao", "Không chuyên chính cho doanh nghiệp lớn"]
+    },
+    {
+      "name": "Microsoft Teams",
+      "logo": "teams-logo.png",
+      "description": "Nền tảng hợp nhất chat, họp, lưu trữ file, phù hợp tổ chức sử dụng Office 365.",
+      "features": ["Họp trực tuyến nâng cao", "Kênh & chat", "Tích hợp Office 365", "Quản lý file tập trung"],
+      "pros": ["Nhiều tính năng", "Ổn cho trường lớn đã dùng Office 365"],
+      "cons": ["Giao diện phức tạp", "Có thể cần bản trả phí cho tổ chức"]
+    }
+  ],
+  "compareRows": [
+    {"criteria":"Chi phí","gc":"Miễn phí cơ bản (Workspace for Education)","ms":"Miễn phí cơ bản; một số tính năng yêu cầu trả phí"},
+    {"criteria":"Dễ sử dụng","gc":"Rất dễ cho GV ít CNTT","ms":"Đa chức năng -> cần thời gian học"},
+    {"criteria":"Hạ tầng yêu cầu","gc":"Nhẹ, chạy tốt trên máy yếu","ms":"Yêu cầu băng thông & máy tốt hơn"},
+    {"criteria":"Tương tác","gc":"Tốt (bài tập, comment)","ms":"Rất tốt (chat, meeting, breakout)"},
+    {"criteria":"Quản lý lớp lớn","gc":"Phù hợp, quản lý đơn giản","ms":"Phù hợp nhưng cần quản trị"}
+  ],
+  "reasons": [
+    "Miễn phí hoàn toàn cho trường học; tiết kiệm chi phí cho 2.500 học sinh.",
+    "Giao diện trực quan, ít thao tác — giảm rào cản cho giáo viên ít kinh nghiệm CNTT.",
+    "Tích hợp Google Drive/Docs/Sheets/Meet giúp tiết kiệm thời gian soạn bài và lưu trữ.",
+    "Hoạt động mượt trên thiết bị cấu hình yếu; học sinh dễ truy cập bằng điện thoại.",
+    "Cộng đồng hỗ trợ, nhiều hướng dẫn, video microlearning cho giáo viên."
+  ],
+  "resources": [
+    {"title":"Checklist triển khai 8 tuần","desc":"Danh sách công việc triển khai theo tuần","link":"#"},
+    {"title":"Video hướng dẫn dành cho giáo viên (5 phút)","desc":"Cách tạo lớp, giao bài, chấm điểm","link":"#"},
+    {"title":"Mẫu bài giảng Flipped Classroom","desc":"Template Google Slides & Docs","link":"#"}
+  ],
+  "deploymentPlanText": "Tuần 1-2: Chuẩn bị & test\\nTuần 3-4: Tập huấn GV (workshop)\\nTuần 5: Pilot 5 lớp\\nTuần 6-7: Điều chỉnh, mở rộng\\nTuần 8+: Hỗ trợ liên tục & đánh giá",
+  "media": {
+    "mainImage": "illustration.jpg",
+    "introVideo": "intro.mp4",
+    "bgBack": "bg-back.jpg",
+    "bgMid": "bg-mid.png",
+    "bgFront": "bg-front.png"
+  }
+}
